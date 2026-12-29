@@ -11,7 +11,7 @@ claude plugin marketplace add peterlada/persona-pippin
 claude plugin install persona-pippin@persona-pippin
 ```
 
-Start a new session afterwards. To get a newer version later, run `claude plugin marketplace update persona-pippin` and then `claude plugin update persona-pippin@persona-pippin`.
+Start a new session afterwards. There are no version numbers: every change on `main` is an update. To get the latest, run `claude plugin marketplace update persona-pippin` and then `claude plugin update persona-pippin@persona-pippin`, or turn on auto-update for the marketplace under `/plugin` in Claude Code.
 
 ## Use
 
