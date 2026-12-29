@@ -1,0 +1,19 @@
+{
+  "name": "persona-pippin",
+  "version": "1.0.0",
+  "description": "Reviews iPhone, iPad, Mac, Apple Watch, Apple TV and CarPlay apps against Apple's Human Interface Guidelines.",
+  "author": {
+    "name": "peterlada",
+    "url": "https://github.com/peterlada"
+  },
+  "homepage": "https://github.com/peterlada/persona-pippin",
+  "repository": "https://github.com/peterlada/persona-pippin",
+  "license": "MIT",
+  "keywords": [
+    "design-review",
+    "ios",
+    "swiftui",
+    "human-interface-guidelines",
+    "watchos"
+  ]
+}

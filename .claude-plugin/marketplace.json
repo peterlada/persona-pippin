@@ -1,0 +1,14 @@
+{
+  "name": "persona-pippin",
+  "owner": {
+    "name": "peterlada"
+  },
+  "description": "Reviews iPhone, iPad, Mac, Apple Watch, Apple TV and CarPlay apps against Apple's Human Interface Guidelines.",
+  "plugins": [
+    {
+      "name": "persona-pippin",
+      "source": "./",
+      "description": "Reviews iPhone, iPad, Mac, Apple Watch, Apple TV and CarPlay apps against Apple's Human Interface Guidelines."
+    }
+  ]
+}
