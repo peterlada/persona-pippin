@@ -2,6 +2,8 @@
 
 Pippin is a design reviewer for Apple platforms. Give it a screen, a mockup, a design canvas or a pull request, and it says what doesn't belong there, which guideline says so, and what to use instead. It reports; it never changes your code.
 
+[![Support on Patreon](.github/patreon.svg)](https://www.patreon.com/peterlada)
+
 ## Install
 
 In Claude Code, from a terminal:
