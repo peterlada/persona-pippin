@@ -46,4 +46,4 @@ The notes summarise Apple's [Human Interface Guidelines](https://developer.apple
 
 [MIT](LICENSE), for the persona and the notes in this repository. It doesn't cover the guidelines they refer to.
 
-Other personas: [Druid](https://github.com/peterlada/persona-druid), [Archie](https://github.com/peterlada/persona-archie).
+Other personas: [Druid](https://github.com/peterlada/persona-druid), [Archie](https://github.com/peterlada/persona-archie), [Miles](https://github.com/peterlada/persona-miles).
